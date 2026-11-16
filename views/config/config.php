@@ -2,9 +2,9 @@
 
 use humhub\modules\admin\models\forms\UserEditForm;
 use humhub\modules\mostactiveusers\models\ConfigureForm;
-use humhub\modules\ui\form\widgets\MultiSelect;
 use humhub\widgets\bootstrap\Button;
 use humhub\widgets\form\ActiveForm;
+use humhub\widgets\form\MultiSelect;
 
 /* @var $model ConfigureForm */
 ?>

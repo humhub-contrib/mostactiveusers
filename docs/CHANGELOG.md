@@ -1,6 +1,11 @@
 Changelog
 =========
 
+0.5.0 (Unreleased)
+------------------
+- Enh: `MultiSelect` of the core namespace instead of the deprecated `ui` module class
+- Enh: Tabler icons for the export buttons
+
 0.4.0 (Unreleased)
 ------------------
 - Fix #41: Respect user visibility in the ranking; Count only public published content; Skip users without activity; Refresh the cache on user, group and content changes; Faster query

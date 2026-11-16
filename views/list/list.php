@@ -27,10 +27,10 @@ use yii\helpers\Url;
         <?php $buttons = [
             Button::none(Yii::t('MostactiveusersModule.base', 'Export as {type}', ['type' => 'csv']))
                 ->link(Url::to(['/mostactiveusers/list/export', 'format' => 'csv']))
-                ->icon('file-code-o'),
+                ->icon('file-code'),
             Button::none(Yii::t('MostactiveusersModule.base', 'Export as {type}', ['type' => 'xlsx']))
                 ->link(Url::to(['/mostactiveusers/list/export', 'format' => 'xlsx']))
-                ->icon('file-excel-o'),
+                ->icon('file-spreadsheet'),
         ]; ?>
         <div class="btn-group dropdown float-end mb-3">
             <?= Button::accent()
