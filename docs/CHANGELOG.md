@@ -3,6 +3,7 @@ Changelog
 
 0.5.0 (Unreleased)
 ------------------
+- Enh: The rank is a neutral badge of the core 1.20 (humhub/humhub#8880)
 - Enh: `MultiSelect` of the core namespace instead of the deprecated `ui` module class
 - Enh: Tabler icons for the export buttons
 

@@ -67,7 +67,7 @@ use yii\helpers\Url;
                 <a href="<?php echo $user->getUrl(); ?>">
                     <div class="d-flex">
                         <span
-                            class="fs-2 badge rounded-pill text-bg-light"
+                            class="fs-2 badge rounded-pill"
                             style="width: 40px; height: 40px; font-size: <?= $fontSize ?>px !important; padding-top: <?= $paddingTop ?>px;">
                             <?= $rank ?>
                         </span>
